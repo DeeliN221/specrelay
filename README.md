@@ -168,3 +168,7 @@ prompts and integrations that still invoke the old command. Go users can
 install it with `go install github.com/DeeliN221/specrelay/cmd/specrelay@latest`.
 Both entry points run the same implementation. New projects and skills use
 `specrelay`; existing prompt text is not rewritten automatically.
+
+## License
+
+[MITNC-1.0](LICENSE-MITNC) applies only to original contributions whose copyright belongs to DeeliN221. Material from OpenSpec remains under [MIT](LICENSE). Other third-party material retains its original terms.

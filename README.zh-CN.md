@@ -181,3 +181,7 @@ specrelay 内置技能（`specrelay-plan`、`specrelay-create`、`specrelay-exec
 ## 局限性
 
 如果只是一些轻量更改，比如前端样式的微调，没有必要硬套用这个工具。specrelay更适合中大规模的变更，据此什么样的变更算大规模，这个见仁见智，也和执行任务的具体agent（codex/pi/agy/claude 等）的智能程度有关
+
+## 许可
+
+DeeliN221 持有版权的原创改动采用 [MITNC-1.0](LICENSE-MITNC)。源自 OpenSpec 的内容沿用 [MIT 许可证](LICENSE)，其余第三方内容保留原许可。
